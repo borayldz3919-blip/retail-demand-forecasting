@@ -4,9 +4,9 @@ Predicting how many units of a product a store will sell in a week, from its **p
 **promotion** and **holiday** status, using supervised regression with scikit-learn. Includes an interactive Streamlit
 app for what-if analysis and pricing decisions.
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
-![Streamlit](https://img.shields.io/badge/Streamlit-app-red)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)](https://scikit-learn.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-app-red)](https://streamlit.io/)
 
 ---
 
