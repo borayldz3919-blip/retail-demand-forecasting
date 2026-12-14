@@ -4,6 +4,8 @@ Predicting how many units of a product a store will sell in a week, from its **p
 **promotion** and **holiday** status, using supervised regression with scikit-learn. Includes an interactive Streamlit
 app for what-if analysis and pricing decisions.
 
+### 🔗 Live demo: **[bora-retail-demand.streamlit.app](https://bora-retail-demand.streamlit.app/)**
+
 ---
 
 ## Table of contents
@@ -133,7 +135,7 @@ Random Forest has the fastest-growing training time, Linear Regression stays con
 
 ## Interactive app
 
-`app.py` is a Streamlit app built on the two best models:
+`app.py` is a Streamlit app built on the two best models. **Try it online: [bora-retail-demand.streamlit.app](https://bora-retail-demand.streamlit.app/)**
 
 - forecast weekly demand and expected revenue for any product, season, price, promotion and holiday combination
 - **demand curve** across the price range, with the **revenue-maximising price**
